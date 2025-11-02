@@ -1,0 +1,209 @@
+HTML ANSWER
+1. What is HTML and why is it used?
+=>
+HTML stand for Hyper Text Markup Language.
+It is used in a WebPage Structure in a content.
+
+
+2. Explain the structure of an HTML document.
+=>
+<!DOCTYPE html>
+<Html>
+<head>
+    <meta charset = "UTF-8">
+    <link rel = "stylesheet" href = "style.css" />
+    <Title>Document</Title>
+</head>
+    <Body>
+            content webpage.
+    </Body>
+</Html>
+
+
+3. What is the difference between <div> and <span>?
+=>
+<div> => <div> tag is used in an only for layout and styling no official meaning in <div> tag.
+<span> => <span> tag is an used in bold, italic word designing, and inside an inline element.
+
+
+4. What is the purpose of the <!DOCTYPE html> declaration?
+=>
+Purpose of <!DOCTYPE html> are Running in the document file in HTML Tag.
+
+
+5. What are semantic HTML tags? Give examples
+=>
+Semantic tag in HTML are used in namely offcourse, sementic tag are purpose in meaningful tag.
+Example => <header>, <section>, <link>, <caption>
+used in an sementic tag both of the meaningful tags.
+
+
+6. Explain the difference between HTML tags and HTML attributes.
+=>
+HTML Tag => HTML Tag are used in an content to define such as { <div>, <span> }
+HTML attributes => inside a tag such as { alt, href }
+
+
+7. What is the purpose of the <head> tag?
+=>
+The purpose of the <head> tag is an Page information of the document such as { title, CSS link }.
+
+
+8. What is the <meta> tag used for?
+=>
+<meta> tag used for all languages, emojis are displaying in webpage. Without it, some character displaying incorrectly.
+
+
+9. What is the difference between <strong> and <b> tags?
+=>
+<strong> tag => <strong> tag are used in the content text will be strong and normally bold.
+<b> tag => <b> tag are used in the text will be Automatically bold.
+
+
+10. What is the difference between ordered and unordered lists?
+Ordered lists are represent a numebered list <ol>
+unordered lists are represent a bulleted list <ul>
+
+
+11. What are block-level and inline elements?
+block level element are start in a new line and takes full width such as { <div>, <p> }
+inline element are stay in same line and keep still takes required spaces such as { <span>, <a> }
+
+
+12. What is the use of the <form> tag? Mention commonly used form input types.
+=>
+Used in  <form> tag are basically input field or <input> tag inside.  <form> tags are help in submitted and created a form in webpage.
+
+
+13. What are self-closing tags? Give examples.
+=>
+self-closing tags are used in self closed such as { <img />, <link /> }
+
+
+14. What is the purpose of the alt attribute in an <img> tag?
+=>
+The purpose of the alt attribute in an <img> tag the alt attributes shows a text in after loaded in img but the img doesn't load then text will be show screen readers and Improved Search Engine Optimization.
+
+
+15. Explain the difference between <link> and <script>.
+=>
+<link> tag are used in relationship in other file or stylesheet and href are connect in url or path.
+<script> are used in connect in the js file in html document.
+
+
+16. What is an iframe? How is it used?
+=>
+<iframe> tag are used in another webpage inside html page. 
+
+
+17. What is the difference between id and class attributes?
+=>
+class attribute are used in multiple element in both of tag.
+id attribute are used in unique only one elemnt in a html tag.
+
+
+18. What is the use of the <table> tag? Name the table-related tags.
+<table> tag are used in a displaying the data in rows or columns with the help of <table> tag.
+Such as -: <th>, <td>, <tr>, <thead>, <tbody>, <tfoot>.
+
+
+19. What are HTML entities? Give examples.
+=> HTML Entities are used in special state entities.
+
+
+20. What is localStorage and sessionStorage in HTML5?
+=> localStorage and sessionStorage in HTML5 are used in the data will be store in both storage. 
+
+
+CSS ANSWER
+1. What is CSS and why do we use it?
+CSS are stands for Castecading StyleSheet. It is used in a design of a webpage body structure in html document link with the help of .css file or <style> tag 
+
+
+2. What are the three ways to apply CSS to a webpage?
+=>
+inline>internal>external
+inline styling has a higher priority.
+
+
+3. What is the difference between class selector and id selector?
+=>
+class selector is an multiple selector of an webpage. it is denoted in { . } 
+id selector is an only one ssletor of webpage. it is denoted in { # }
+
+
+4. What are CSS box model properties?
+=>
+CSS box model properties is an flex, grid, box-shadow, etc.
+
+
+5. Explain padding, margin, and border
+=>
+padding is an inside a element or box.
+margin is an outside a element or box.
+border is an corner of the four all sides.
+
+
+6. What is the difference between display: block, inline, and inline-block?
+=>
+display: block => start in a new line takes full width.
+display: inline => start in a same line takes a required width.
+display: inline-block => start in a stay same line can set height or width allowed.
+
+
+7. What is position property in CSS? Explain its types
+Position Property is an used in default. types-
+absolute, relative, fixed.
+absolute position is an nearest position ancestor,
+relative position is an default position.
+fixed position is an reamin constant does'nt change.
+
+
+8. What is the difference between absolute and relative positioning?
+=>
+Absolute position is an nearest position ancestor,
+Relative position is an default position.
+
+
+9. What is z-index in CSS?
+z-index used in stacking order it has doesn;t word in static default, must be relative, absolute, etc.
+
+
+10. What are pseudo-classes? Give examples.
+pseudo classes is an special state.
+example => :hover, :first-child.
+
+
+
+12. What is the use of flexbox in CSS?
+=> flexbox in css are used in 1-Dimensional layout( either row or column).
+
+
+13. What is CSS Grid?
+=> CSS Grid are used in 2-Dimensional layout ( together rows or columns )
+
+
+14. Explain media queries with example.
+=>
+media queries are used in min-width, max-width. it is used in responsive design.
+min-width allowed smallest width and max-width allowed in larger width.
+
+
+15. What is the difference between visibility: hidden and display: none?
+visibility: hidden are the element is hide but remain space doesn't hide.
+display: none are the element and space aboth are the hides.
+
+
+16. What is overflow in CSS?
+=>
+overflow in css are used in scrolling in the element like as overflow-x, overflow-y.
+
+
+17. What are CSS units? Difference between px, em, rem, %?
+=>
+css units are applying in the css file in styling. px means pixels remain constant, em means parent font size, rem means html font size, % means percentage size.
+
+
+19. What is the difference between transition and animation?
+=>
+transition and animation are used in both of the applying in css the output is an wait like as after some second means 4, 5 second after displaying the output in webpage.
